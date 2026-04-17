@@ -12,7 +12,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            TomaTheme {
+            TomaTheme(dynamicColor = false) {
                 val viewModel: TimerViewModel = viewModel()
                 TimerScreen(viewModel = viewModel)
             }
