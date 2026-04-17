@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Tomato Shape: Slightly squashed for character, centered around 54, 59 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40c-13.25,0 -24,8.5 -24,19s10.75,19 24,19s24,-8.5 24,-19S67.25,40 54,40z" />
+
+    <!-- Tomato Stem/Leaves: Modern, minimalist crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40l-6,-10l6,5l6,-5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40l-12,-3l12,2l12,-2z" />
+
+    <!-- Timer Hand/Clock Indicator: Red on white -->
+    <!-- Center of tomato is 54, 59 -->
+    <path
+        android:strokeColor="#B91D00"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,59l0,-10" />
+    <path
+        android:strokeColor="#B91D00"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,59l8,0" />
+    <path
+        android:fillColor="#B91D00"
+        android:pathData="M54,59m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+
+</vector>
